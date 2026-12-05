@@ -1,0 +1,14 @@
+# 内部规划与私有黑名单绝不入公开仓
+docs/specs/
+.local/
+denylist.local.txt
+*.local.txt
+.env
+.env.*
+
+# 运行产物与缓存
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+Thumbs.db
